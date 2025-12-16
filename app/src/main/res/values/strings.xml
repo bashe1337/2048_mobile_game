@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">2048 Game</string>
+    <string name="play_button">Играть</string>
+    <string name="scores_button">Рекорды</string>
+    <string name="exit_button">Выход</string>
+    <string name="score_label">Очки</string>
+    <string name="best_score_label">Рекорд</string>
+</resources>
